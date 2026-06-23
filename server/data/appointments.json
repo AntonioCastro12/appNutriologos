@@ -1,0 +1,65 @@
+[
+  {
+    "id": "62c86e75-0d69-4388-8cfd-722ac8d6cdb7",
+    "patientName": "Antonio Castro",
+    "patientPhone": "4622601179",
+    "patientEmail": "antoniojcc786@gmail.com",
+    "notes": "",
+    "service": {
+      "id": "primera-consulta",
+      "title": "Primera consulta",
+      "duration": "60 min",
+      "price": 850
+    },
+    "serviceId": "primera-consulta",
+    "date": "2026-06-25",
+    "time": "10:30",
+    "modality": "Presencial",
+    "status": "Confirmada",
+    "createdAt": "2026-06-23T14:46:42.618Z",
+    "integrations": {
+      "whatsapp": {
+        "status": "skipped",
+        "reason": "WhatsApp no configurado."
+      },
+      "calendar": {
+        "status": "skipped",
+        "reason": "Google Calendar no configurado."
+      }
+    }
+  },
+  {
+    "id": "5f731010-753f-4924-bc04-e272c9ee73ef",
+    "patientName": "Caro Valadez",
+    "patientPhone": "4623105704",
+    "patientEmail": "carolinavaladezv@gmail.com",
+    "notes": "",
+    "service": {
+      "id": "primera-consulta",
+      "title": "Primera consulta",
+      "duration": "60 min",
+      "price": 850
+    },
+    "serviceId": "primera-consulta",
+    "date": "2026-06-24",
+    "time": "13:00",
+    "modality": "Presencial",
+    "paymentMethod": "Efectivo",
+    "status": "Confirmada",
+    "createdAt": "2026-06-23T15:33:07.455Z",
+    "integrations": {
+      "whatsapp": {
+        "status": "skipped",
+        "reason": "WhatsApp no configurado."
+      },
+      "email": {
+        "status": "skipped",
+        "reason": "Correo no configurado o paciente sin email."
+      },
+      "calendar": {
+        "status": "skipped",
+        "reason": "Google Calendar no configurado."
+      }
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "fd74946b-97f4-4f5a-9930-b63f1fc805b8",
+    "items": [
+      {
+        "productId": "barritas-proteina",
+        "name": "Barritas de proteina",
+        "quantity": 2,
+        "price": 48,
+        "subtotal": 96
+      }
+    ],
+    "total": 96,
+    "status": "Pendiente de pago",
+    "createdAt": "2026-06-23T14:41:51.048Z"
+  },
+  {
+    "id": "b6d0bae6-b4ed-403a-88cf-4b5ea6813486",
+    "items": [
+      {
+        "productId": "barritas-proteina",
+        "name": "Barritas de proteina",
+        "quantity": 2,
+        "price": 48,
+        "subtotal": 96
+      }
+    ],
+    "total": 96,
+    "status": "Pendiente de pago",
+    "createdAt": "2026-06-23T14:42:01.539Z"
+  },
+  {
+    "id": "e4f7b3fd-9e06-4dbe-b48a-361e2f807669",
+    "items": [
+      {
+        "productId": "barritas-proteina",
+        "name": "Barritas de proteina",
+        "quantity": 2,
+        "price": 48,
+        "subtotal": 96
+      }
+    ],
+    "total": 96,
+    "status": "Pendiente de pago",
+    "createdAt": "2026-06-23T15:18:41.356Z"
+  }
+]
